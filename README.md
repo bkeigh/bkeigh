@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👋 I'm Brendan</h1>
 
 <h3 align="center">
-Applied AI Engineer • Creative Developer • Founder
+Frontend Web Dev turned Applied Agentic Engineer • Creative Developer • Founder
 </h3>
 
 <p align="center">
@@ -13,16 +13,16 @@ and digital tools that turn ideas into real things.
 
 ## 👨🏽‍💻 About Me
 
-I'm a builder interested in the intersection of:
+I'm a founder/builder interested in the intersection of:
 
-- 🤖 Artificial Intelligence
+- 🤖 AI/LLM's - Large Language Models
 - 💻 Software Engineering
 - 🎨 Creative Technology
-- 📱 Product Design
 - 🎥 Media & Storytelling
 - 🚀 Entrepreneurship
+- 📱 Product Design
 
-I'm currently focused on learning the fundamentals of programming
+I'm currently focused on learning the principles & fundamentals of code
 while building real-world products with modern AI development tools.
 
 I like understanding not only **how to build something**, but
@@ -46,6 +46,10 @@ I like understanding not only **how to build something**, but
 A faith-based daily experience centered around Scripture,
 prayer, quests and interactive Christian learning.
 
+### RoseCode
+A zero-hero code learning platform built around my code
+learning journey.
+
 ### Creative Software
 Experimental applications combining AI, games,
 product design and interactive experiences.
@@ -58,7 +62,7 @@ video production, software and digital experiences.
 
 ## 🌱 Currently Learning
 
-- Computer Science fundamentals
+- Computer Science Principles
 - JavaScript & TypeScript
 - Python
 - Data structures & algorithms
@@ -72,13 +76,13 @@ video production, software and digital experiences.
 
 ## 📫 Find Me
 
-[Website](https://example.com) •
-[LinkedIn](https://linkedin.com/) •
-[YouTube](https://youtube.com/) •
-[Instagram](https://instagram.com/)
+[Website](https://brndn.app) •
+[LinkedIn](https://linkedin.com/brendanwkenney) •
+[YouTube](https://youtube.com/@BrendanKenney) •
+[Instagram](https://instagram.com/brendankenney)
 
 ---
 
 <p align="center">
-  <i>Building things. Breaking things. Learning why they broke.</i>
+  <i>Building things. Breaking things. Learning why they broke. That's the name of the game yo!</i>
 </p>
