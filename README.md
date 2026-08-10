@@ -1,4 +1,4 @@
-<h1 align="center">Hey 👋 I'm Brendan</h1>
+<h1 align="center"> 👋 Yo, it's Brendan aka bkeigh 🫡</h1>
 
 <h3 align="center">
 Frontend Web Dev turned Applied Agentic Engineer • Creative Developer • Founder
