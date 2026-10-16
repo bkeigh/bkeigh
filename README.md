@@ -34,7 +34,7 @@ I like understanding not only **how to build something**, but
 
 <p align="left">
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs,html,css,tailwind,supabase,git,github,vscode,vercel" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs,html,css,tailwind,supabase,git,github,vscode,vercel,lua,svelte" />
 
 </p>
 
