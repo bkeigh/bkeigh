@@ -1,11 +1,7 @@
-<h1 align="center"> 👋 Yo, it's Brendan aka bkeigh 🫡</h1>
-
-<h3 align="center">
-Frontend Web Dev turned Applied Agentic Engineer • Creative Developer • Founder
-</h3>
+<h1 align="center"> 👋 yo, it's Brendan aka bkeigh 🫡</h1>
 
 <p align="center">
-I build software, creative experiences, AI-powered products,
+i build software, creative experiences, ai(is i guess)-powered products,
 and digital tools that turn ideas into real things.
 </p>
 
@@ -13,7 +9,7 @@ and digital tools that turn ideas into real things.
 
 ## 👨🏽‍💻 About Me
 
-I'm a founder/builder interested in the intersection of:
+what's up. im a full stack creative director by day and a founder/builder by night, and im interested in the intersection of:
 
 - 🤖 AI/LLM's - Large Language Models
 - 💻 Software Engineering
@@ -22,10 +18,10 @@ I'm a founder/builder interested in the intersection of:
 - 🚀 Entrepreneurship
 - 📱 Product Design
 
-I'm currently focused on learning the principles & fundamentals of code
-while building real-world products with modern AI development tools.
+im currently focused on learning the principles & fundamentals of code
+while building real-world products with modern ai development tools.
 
-I like understanding not only **how to build something**, but
+i like understanding not only **how to build something**, but
 **why the technology underneath it works.**
 
 ---
@@ -42,6 +38,9 @@ I like understanding not only **how to build something**, but
 
 ## 🚀 What I'm Building
 
+### HarborDock
+An intuitive  app for creative businesses that acts as an all-in-one toolkit.
+
 ### BibleQuest
 A faith-based daily experience centered around Scripture,
 prayer, quests and interactive Christian learning.
@@ -50,13 +49,14 @@ prayer, quests and interactive Christian learning.
 A zero-hero code learning platform built around my code
 learning journey.
 
-### Creative Software
-Experimental applications combining AI, games,
-product design and interactive experiences.
-
 ### Winterhill
 Creative media and technology projects spanning
 video production, software and digital experiences.
+
+
+### Creative Software
+Experimental applications combining AI, games,
+product design and interactive experiences.
 
 ---
 
@@ -84,5 +84,5 @@ video production, software and digital experiences.
 ---
 
 <p align="center">
-  <i>Building things. Breaking things. Learning why they broke. That's the name of the game yo!</i>
+  <I>building things. breaking things. learning why they broke. that's the name of the game</i>
 </p>
